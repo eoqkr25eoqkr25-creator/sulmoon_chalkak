@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+outputs/
+input/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.xlsx
+.env
+.venv/
+venv/
+codex_social_manual_pivot.csv
+templates/family-relationship-short-form.json
